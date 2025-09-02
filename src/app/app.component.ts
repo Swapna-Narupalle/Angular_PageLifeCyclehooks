@@ -6,13 +6,29 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  empName="Swapna";
+  //compA
 
-  constructor(){
-    setTimeout(()=>{
-       this.empName="Mounika";
-    },4000)
-  }
+  // empName="Swapna";
+
+  // constructor(){
+  //   setTimeout(()=>{
+  //      this.empName="Mounika";
+  //   },4000)
+  // }
+
+
+
+
+
+
+
+  //compB
+  
+
+
+
+
+
 
   
 

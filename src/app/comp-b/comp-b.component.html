@@ -1,0 +1,74 @@
+{{stuName | uppercase}}
+<!-- Output - SWAPNA -->
+
+<br>
+{{collegeName | lowercase}}
+<!-- Output - ksrmce -->
+
+
+<!-- ✅ Correct Angular Date Pipe Tokens
+
+1) M / MM → Month (1–12)
+2) MMM → Abbreviated month name (e.g., Jun)
+3) MMMM → Full month name (e.g., June)
+4) d / dd → Day of month
+5) y / yyyy → Year
+6) h / hh → Hour (1–12, AM/PM)
+7) H / HH → Hour (0–23)
+8) m / mm → Minutes
+9) s / ss → Seconds
+10)a → AM / PM -->
+
+
+<br>
+{{joiningDate}}
+<!-- Output - Mon Sep 01 2025 16:37:11 GMT+0530 (India Standard Time) -->
+
+
+<br>
+{{joiningDate  | date}}
+<!-- Output - Sep 1, 2025 -->
+
+
+<br>Medium:
+{{joiningDate  | date:'medium'}}
+<!-- Output - Medium: Sep 1, 2025, 4:37:11 PM -->
+
+
+<br>shortTime :
+{{joiningDate  | date:'shortTime'}}
+<!-- Output - shortTime : 4:43 PM -->
+
+
+<br>'mm:ss' :
+{{joiningDate  | date:'mm:ss'}}
+<!-- Output - mm:ss: 37:11 -->
+
+
+<br>'MMM dd, yyyy 'at' hh:mm a"' : 
+{{joiningDate | date:"MMM dd, yyyy 'at' hh:mm:ss a"}}
+<!-- // output is 'MMM dd, yyyy 'at' hh:mm a"' : Sep 01, 2025 at 05:58:25 PM-->
+
+
+<br>
+{{collegeFee | currency}}
+<!-- output: $200,000.00 -->
+
+<br>
+{{collegeFee |currency:'INR':'symbol':'1.0-0'}}
+<!-- output: ₹200,000 -->
+
+
+<!-- customPipes -->
+  <!-- <p style="color: deeppink;">
+    {{aboutCollege |   truncate:7:'more'}}
+ </p> -->
+
+
+ <p style="color: deeppink;">
+    {{ isExpanded ? aboutCollege : (aboutCollege | truncate:7:'more') }}
+  <a href="#" (click)="btnExpandclick($event)">
+    {{ isExpanded ? 'less' : 'more' }}
+  </a>
+ </p>
+
