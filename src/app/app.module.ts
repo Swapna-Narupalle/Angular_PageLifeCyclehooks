@@ -5,13 +5,15 @@ import { AppComponent } from './app.component';
 import { CompAComponent } from './comp-a/comp-a.component';
 import { CompBComponent } from './comp-b/comp-b.component';
 import { TruncatePipe } from './truncate.pipe';
+import { HighlightDirective } from './highlight.directive';
 
 @NgModule({
   declarations: [
     AppComponent,
     CompAComponent,
     CompBComponent,
-    TruncatePipe
+    TruncatePipe,
+    HighlightDirective
   ],
   imports: [
     BrowserModule
